@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1215,50:0F2922,100:1A103D&height=210&section=header&text=Shahir%20Ali&fontSize=56&fontColor=34D399&animation=twinkling&fontAlignY=36&desc=AI%20/%20ML%20Engineer%20%E2%80%A2%20Founder%20%40%20DeHype%20AI&descAlignY=58&descSize=18" width="100%" />
+<img src="./assets/hero.svg" width="100%" alt="Shahir Ali — AI/ML & Agentic Systems" />
 
 <a href="https://dehypeai.in">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=34D399&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=55&lines=Founder+%40+DeHype+AI+(dehypeai.in)+%E2%80%94+Anti-Hype+AI+Literacy;Building+AI+Radiologist+Assistant+(MedGemma)+for+SIH;CycloCast+%E2%80%A2+ShelfSense+%E2%80%A2+GSSoC'26+AI%2FAgents+Contributor;%22I+don't+just+train+models+%E2%80%94+I+interrogate+them.%22" alt="Typing SVG" />
